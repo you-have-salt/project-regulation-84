@@ -22,11 +22,11 @@ const sceneAssets = {
   },
   phase2: {
     bgm: './sounds/bgm2.mp3',
-    bootInitial: './images/logo3.PNG',
-    bootCompleted: './images/logo4.PNG',
+    bootInitial: './images/logo3.png',
+    bootCompleted: './images/logo4.png',
     headerTitle: 'ARG // Hell Mart',
     pageTitle: 'Hell Mart',
-    favicon: './images/favicon2.PNG'
+    favicon: './images/favicon2.png'
   }
 };
 
@@ -252,8 +252,8 @@ const levelDatabase = [
     passcodes: ["unlock 004", "004"],
     isReleased: true,
     reward: {
-      title: "第三階段：通關機密檔案",
-      text: "【恭喜通關】你已完成全數關卡，解開最終迷局！",
+      title: "通關機密檔案",
+      text: "【恭喜通關】",
       imageUrl: "",
       audioUrl: "",
       videoUrl: ""
@@ -267,7 +267,7 @@ const levelDatabase = [
     passcodes: ["unlock 005", "005"],
     isReleased: true,
     reward: {
-      title: "第五線索：核心重構已啟動",
+      title: "核心重構已啟動",
       text: "【警告】終端環境已切換至新狀態，請技術人員確認",
       imageUrl: "",
       audioUrl: "",
@@ -276,7 +276,7 @@ const levelDatabase = [
   },
   {
     level: 6,
-    title: "第五階段：深層貨架",
+    title: "深層貨架",
     summary: "進入變更後的賣場深處，尋找隱藏記錄。",
     clueText: "【機密線索 #06】\n請填入第六關提示與密鑰。",
     passcodes: ["unlock 006", "006"],
@@ -291,7 +291,7 @@ const levelDatabase = [
   },
   {
     level: 7,
-    title: "第六階段：最終結算",
+    title: "結算",
     summary: "面對最終稽核，完成最後授權。",
     clueText: "【機密線索 #07】\n請填入第七關提示與密鑰。",
     passcodes: ["unlock 007", "007"],
