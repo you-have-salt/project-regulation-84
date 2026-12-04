@@ -24,7 +24,6 @@
   padding: 0;
 }
 
-/* 避免行動裝置橫向滾動條與雙擊放大延遲 */
 html, body {
   width: 100%;
   overflow-x: hidden;
