@@ -129,7 +129,7 @@ const levelDatabase = [
     summary: "一張貼在牆上的營運表",
     clueText: "觀察社群貼文中發布的圖片\n提示：部分數字被圈起來是有什麼目的嗎?\n為什麼有幾串數字的顏色不一樣?",
     passcodes: ["unlock 63015", "63015"],
-    isReleased: true,
+    isReleased: false,
     reward: {
       title: "報告：機密檔案已開啟",
       text: "【系統警告】授權成功\n一張被撕掉的告示表\n除了內容被塗黑外好像在哪看過它?",
