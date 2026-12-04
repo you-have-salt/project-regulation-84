@@ -219,8 +219,8 @@ const levelDatabase = [
     title: "非日常籌備",
     summary: "一張貼在牆上的營運表",
     clueText: "觀察社群貼文中發布的圖片\n提示：部分數字被圈起來是有什麼目的嗎?\n為什麼有幾串數字的顏色不一樣?",
-    passcodes: ["unlock 63015", "63015"],
-    isReleased: false,
+    passcodes: ["unlock 002", "002"],
+    isReleased: true,
     reward: {
       title: "報告：機密檔案已開啟",
       text: "【系統警告】授權成功\n一張被撕掉的告示表\n除了內容被塗黑外好像在哪看過它?",
@@ -235,7 +235,7 @@ const levelDatabase = [
     summary: "防火牆阻擋了去路",
     clueText: "請靜待社群發布線索",
     passcodes: ["unlock 003", "003"],
-    isReleased: false,
+    isReleased: true,
     reward: {
       title: "報告：機密檔案已開啟",
       text: "【系統通知】一張手寫筆記的照片\n據說只找到作者第一天的紀錄",
@@ -250,7 +250,7 @@ const levelDatabase = [
     summary: "最後的防火牆阻擋了去路，拼湊所有舊線索解開總機密。",
     clueText: "【機密線索 #03】\n將所有過關獲得的關鍵字組合成最終金鑰。",
     passcodes: ["unlock 004", "004"],
-    isReleased: false,
+    isReleased: true,
     reward: {
       title: "第三階段：通關機密檔案",
       text: "【恭喜通關】你已完成全數關卡，解開最終迷局！",
@@ -265,7 +265,7 @@ const levelDatabase = [
     summary: "突破第五層鎖定，觸發系統核心重構。",
     clueText: "【機密線索 #05】\n輸入最終指令，重寫終端環境。",
     passcodes: ["unlock 005", "005"],
-    isReleased: false,
+    isReleased: true,
     reward: {
       title: "第五線索：核心重構已啟動",
       text: "【警告】終端環境已切換至新狀態，請技術人員確認",
@@ -280,7 +280,7 @@ const levelDatabase = [
     summary: "進入變更後的賣場深處，尋找隱藏記錄。",
     clueText: "【機密線索 #06】\n請填入第六關提示與密鑰。",
     passcodes: ["unlock 006", "006"],
-    isReleased: false,
+    isReleased: true,
     reward: {
       title: "第六線索：深層檔案已開啟",
       text: "【系統紀錄】已取得第六層資料。",
