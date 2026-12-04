@@ -37,10 +37,10 @@ body {
   font-family: var(--font-mono);
   line-height: 1.5;
   min-height: 100vh;
-  padding: 12px; /* 手機端預設較小邊距 */
+  padding: 12px;
+  transition: background-color 0.5s ease, color 0.5s ease;
 }
 
-/* CRT 螢幕復古效果 (手機端降低不透明度確保清晰) */
 .crt-screen::before {
   content: " ";
   display: block;
@@ -53,9 +53,6 @@ body {
   opacity: 0.4;
 }
 
-/* ==========================================
-   2. 開場載入畫面 (Boot Loader RWD)
-   ========================================== */
 .boot-loader-overlay {
   position: fixed;
   top: 0; left: 0; width: 100vw; height: 100vh;
@@ -93,7 +90,7 @@ body {
 
 .boot-image-container {
   width: 100%;
-  height: clamp(160px, 35vh, 240px); /* 動態高度自適應手機螢幕 */
+  height: clamp(160px, 35vh, 240px);
   background: #000;
   border: 1px solid var(--panel-border);
   margin-bottom: 10px;
@@ -150,7 +147,7 @@ body {
 
 .terminal-header {
   display: flex;
-  flex-direction: column; /* 手機預設直向排列 */
+  flex-direction: column;
   gap: 12px;
   border: 1px solid var(--panel-border);
   background-color: var(--panel-bg);
@@ -183,7 +180,7 @@ body {
 
 .status-group {
   display: flex;
-  flex-wrap: wrap; /* 自動換行適應窄螢幕 */
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
@@ -202,7 +199,7 @@ body {
   text-decoration: none;
   cursor: pointer;
   border-radius: 2px;
-  min-height: 32px; /* Touch 目標優化 */
+  min-height: 32px;
 }
 
 .instagram-btn {
@@ -270,13 +267,13 @@ body {
 
 .terminal-input-group {
   display: flex;
-  flex-direction: column; /* 手機端自動拉長為上下排列 */
+  flex-direction: column;
   gap: 8px;
   margin-bottom: 12px;
 }
 
 .prompt-symbol {
-  display: none; /* 手機端隱藏前導符號節省空間 */
+  display: none;
 }
 
 .cmd-input {
@@ -472,12 +469,12 @@ body {
   height: auto;
   border: 1px solid var(--panel-border);
 }
+
 @media (min-width: 600px) {
   body {
     padding: 20px;
   }
 
-  /* 平板以上 Header 橫向切換 */
   .terminal-header {
     flex-direction: row;
     align-items: center;
@@ -501,7 +498,6 @@ body {
     white-space: nowrap;
   }
 
-  /* 卡片頭部左右對齊 */
   .clue-card-header {
     flex-direction: row;
     justify-content: space-between;
@@ -511,20 +507,21 @@ body {
   .clue-card-actions {
     flex-direction: row;
   }
+
   ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-.console-box, .modal-body {
-  -ms-overflow-style: none;  /* IE and Edge */
-  scrollbar-width: none;  /* Firefox */
+    width: 6px;
+    height: 6px;
+  }
+  .console-box, .modal-body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .console-box::-webkit-scrollbar,
+  .modal-body::-webkit-scrollbar {
+    display: none;
+  }
 }
 
-.console-box::-webkit-scrollbar, 
-.modal-body::-webkit-scrollbar {
-  display: none; /* Chrome, Safari, Opera */
-}
-}
 .terminal-footer {
   margin-top: 24px;
   padding: 16px 12px;
@@ -539,4 +536,43 @@ body {
   color: #6e7681;
   line-height: 1.4;
   letter-spacing: 0.3px;
+}
+
+body.phase-two {
+  --bg-color: #120709;
+  --panel-bg: #1d0c10;
+  --panel-border: #5c1d28;
+  --text-main: #f3d6dc;
+  --accent-red: #ff3355;
+  --accent-green: #ff9e64;
+  --accent-yellow: #ff79c6;
+  --accent-cyan: #ff5577;
+  --accent-purple: #d65db1;
+}
+
+body.phase-two .crt-screen::before,
+.crt-screen.phase-two::before {
+  background: linear-gradient(
+    rgba(35, 5, 10, 0) 50%,
+    rgba(120, 0, 20, 0.28) 50%
+  );
+  background-size: 100% 3px;
+  opacity: 0.55;
+}
+
+body.phase-two .boot-loader-overlay {
+  background-color: #090204;
+}
+
+body.phase-two .boot-box {
+  background: #14070a;
+  box-shadow: 0 0 24px rgba(255, 85, 119, 0.28);
+}
+
+body.phase-two .modal-box {
+  box-shadow: 0 0 24px rgba(255, 85, 119, 0.2);
+}
+
+body.phase-two .clue-card {
+  background: #120609;
 }
